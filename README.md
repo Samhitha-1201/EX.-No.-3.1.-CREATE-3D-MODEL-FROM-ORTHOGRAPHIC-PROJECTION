@@ -87,6 +87,8 @@ To create a 3D model from given orthographic projection.
 
 <img width="330" height="391" alt="WhatsApp Image 2026-11-29 at 15 59 20" src="https://github.com/user-attachments/assets/60729be8-05d3-4937-9795-d1cb02310663" />
 
+<img width="846" height="646" alt="{4F45F073-3310-49C3-BC88-AB2AD7547563}" src="https://github.com/user-attachments/assets/d38ecc32-81ae-461f-8620-7cef35c4eba4" />
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
